@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Hexagon background -->
+  <path d="M24 2L43.5 14V34L24 46L4.5 34V14L24 2Z" fill="#7C3AED"/>
+  <!-- Inner accent -->
+  <path d="M24 8L38 17V31L24 40L10 31V17L24 8Z" fill="#8B5CF6"/>
+  <!-- Letter R stylized -->
+  <path d="M17 15H28C32 15 35 18 35 22C35 25.5 32.5 28 29 28.5L35 36H29L24 29H21V36H17V15ZM21 25H27C29 25 31 23.5 31 22C31 20.5 29 19 27 19H21V25Z" fill="white"/>
+  <!-- Tech circuit accent -->
+  <circle cx="12" cy="24" r="2.5" fill="#F59E0B"/>
+  <line x1="14.5" y1="24" x2="17" y2="24" stroke="#F59E0B" stroke-width="2"/>
+</svg>
