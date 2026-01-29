@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react'
 import { Link, Routes, Route } from 'react-router-dom'
 import { useAuth, useUser, UserButton } from '@clerk/clerk-react'
-import { adminApi, IntakeSubmission } from '../../lib/api'
-import { setAuthTokenGetter } from '../../lib/api'
+import { adminApi, setAuthTokenGetter } from '../../lib/api'
+import type { IntakeSubmission } from '../../lib/api'
 
 export default function AdminDashboard() {
   const { getToken } = useAuth()
